@@ -3,7 +3,10 @@
 “symbol”: “LU7S”,
 “description”: “LumaSphere is an integrated digital technology ecosystem focused on exploring the convergence of Artificial Intelligence (AI) and Web3 technologies.”,
 “image”: “https://raw.githubusercontent.com/dafallh85/lumasphere-LU7S/main/LU7S_256px.png”,
-“external_url”: “https://LumaSphere.sbs/”,
+“external_url”: “https://lumasphere.sbs/”,
+“contact”: {
+“email”: “lu7s@lumasphere.sbs”
+},
 “attributes”: [
 {
 “trait_type”: “Blockchain”,
@@ -16,6 +19,10 @@
 {
 “trait_type”: “Token Standard”,
 “value”: “SPL Token”
+},
+{
+“trait_type”: “Network”,
+“value”: “Solana Mainnet”
 }
 ]
 }
