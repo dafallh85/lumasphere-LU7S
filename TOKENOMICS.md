@@ -55,4 +55,5 @@ Token-related information should be checked against the official Solana Mint Add
 
 LumaSphere (LU7S)
 
-Official Website: https://LumaSphere.sbs/
+Official Website: https://lumasphere.sbs/
+Contact Email: lu7s@lumasphere.sbs
