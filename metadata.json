@@ -1,6 +1,21 @@
 {
-  "name": "LumaSphere",
-  "symbol": "LU7S",
-  "description": "LumaSphere (LU7S) is a digital token on the Solana blockchain.",
-  "image": "https://raw.githubusercontent.com/dafallh85/lumasphere-LU7S/main/LU7S_256px.png"
+“name”: “LumaSphere”,
+“symbol”: “LU7S”,
+“description”: “LumaSphere is an integrated digital technology ecosystem focused on exploring the convergence of Artificial Intelligence (AI) and Web3 technologies.”,
+“image”: “https://raw.githubusercontent.com/dafallh85/lumasphere-LU7S/main/LU7S_256px.png”,
+“external_url”: “https://LumaSphere.sbs/”,
+“attributes”: [
+{
+“trait_type”: “Blockchain”,
+“value”: “Solana”
+},
+{
+“trait_type”: “Category”,
+“value”: “AI & Web3”
+},
+{
+“trait_type”: “Token Standard”,
+“value”: “SPL Token”
+}
+]
 }
