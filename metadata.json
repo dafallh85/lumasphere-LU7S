@@ -1,28 +1,35 @@
 {
-“name”: “LumaSphere”,
-“symbol”: “LU7S”,
-“description”: “LumaSphere is an integrated digital technology ecosystem focused on exploring the convergence of Artificial Intelligence (AI) and Web3 technologies.”,
-“image”: “https://raw.githubusercontent.com/dafallh85/lumasphere-LU7S/main/LU7S_256px.png”,
-“external_url”: “https://lumasphere.sbs/”,
-“contact”: {
-“email”: “lu7s@lumasphere.sbs”
-},
-“attributes”: [
-{
-“trait_type”: “Blockchain”,
-“value”: “Solana”
-},
-{
-“trait_type”: “Category”,
-“value”: “AI & Web3”
-},
-{
-“trait_type”: “Token Standard”,
-“value”: “SPL Token”
-},
-{
-“trait_type”: “Network”,
-“value”: “Solana Mainnet”
-}
-]
+  "name": "LumaSphere",
+  "symbol": "LU7S",
+  "description": "LumaSphere is an integrated digital technology ecosystem focused on exploring the convergence of Artificial Intelligence (AI) and Web3 technologies.",
+  "image": "https://raw.githubusercontent.com/dafallh85/lumasphere-LU7S/main/LU7S_256px.png",
+  "external_url": "https://lumasphere.sbs/",
+  "contact": {
+    "email": "lu7s@lumasphere.sbs"
+  },
+  "extensions": {
+    "website": "https://lumasphere.sbs/",
+    "email": "lu7s@lumasphere.sbs",
+    "github": "https://github.com/dafallh85/lumasphere-LU7S",
+    "telegram": "https://t.me/+Z8ah_Nqz68AxODVk",
+    "twitter": "https://x.com/lumaspherelu7s"
+  },
+  "attributes": [
+    {
+      "trait_type": "Blockchain",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Category",
+      "value": "AI & Web3"
+    },
+    {
+      "trait_type": "Token Standard",
+      "value": "SPL Token"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Solana Mainnet"
+    }
+  ]
 }
