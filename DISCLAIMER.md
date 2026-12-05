@@ -51,4 +51,5 @@ By interacting with digital assets or related services, users acknowledge that t
 
 LumaSphere (LU7S)
 
-Official Website: https://LumaSphere.sbs/
+Official Website: https://lumasphere.sbs/
+Contact Email: lu7s@lumasphere.sbs
