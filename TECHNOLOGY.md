@@ -62,4 +62,5 @@ LumaSphere (LU7S)
 
 AI • Web3 • Digital Innovation
 
-Website: https://LumaSphere.sbs/
+Official Website: https://lumasphere.sbs/
+Contact Email: lu7s@lumasphere.sbs
