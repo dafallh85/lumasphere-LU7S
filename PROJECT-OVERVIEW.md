@@ -48,7 +48,8 @@ twx4yHqKNWotS1V5wZ1W66k7j1hmNParXURFw4Uh3i1
 
 Official Communication
 
-Website: https://LumaSphere.sbs/
+Official Website: https://lumasphere.sbs/
+Contact Email: lu7s@lumasphere.sbs
 
 Telegram: https://t.me/+Z8ah_Nqz68AxODVk
 
