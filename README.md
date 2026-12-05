@@ -124,7 +124,8 @@ LumaSphere is guided by:
 11. Official Links
 
 Website:
-https://LumaSphere.sbs/
+Official Website: https://lumasphere.sbs/
+Contact Email: lu7s@lumasphere.sbs
 
 Telegram:
 https://t.me/+Z8ah_Nqz68AxODVk
